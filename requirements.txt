@@ -1,0 +1,17 @@
+# Notebook principal (notebooks/clusterizacao-urbana_anual_e_multianual.ipynb)
+numpy>=2.1
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+matplotlib>=3.9
+seaborn>=0.13
+geopandas>=1.0
+jupyter>=1.0
+ipykernel>=6.29
+
+# Coleta dos dados de satélite (src/coleta), só necessário para refazer a base de CDD
+requests>=2.31
+pystac-client>=0.8
+xarray>=2024.6
+netCDF4>=1.7
