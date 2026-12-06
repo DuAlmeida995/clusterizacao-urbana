@@ -47,7 +47,6 @@ Principais achados:
 - Os perfis têm geografia: o sul e o litoral formam um bloco de C2, o interior norte e oeste é de C3, e as maiores rendas se concentram na região metropolitana, em Campinas e no Vale do Paraíba. O C4 aparece em manchas dispersas.
 - 538 dos 633 municípios (85,0%) mantêm o perfil entre a etapa anual e a multianual no K-Means (ARI de 0,645).
 - O racionamento sobe com a vulnerabilidade: no K-Means multianual, 9,1% dos municípios do C4 relataram racionamento, contra 3,8% na média geral.
-- O Ward concorda só em parte com o K-Means (ARI de 0,57) e gera grupos muito desiguais, por isso o K-Means é o modelo principal.
  
 Limitações:
  
